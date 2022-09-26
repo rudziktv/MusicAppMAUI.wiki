@@ -1,6 +1,6 @@
 # 26.09.2022
 ## New feauters
-* **Adding playlist from YouTube**
+* **(Pre)Adding playlist from YouTube**
 * End of `MediaSource` alert
 ## Improvements
 * Use `Shell.Current.Dispatcher` instead to `GlobalData.GlobalPlayer.Dispatcher`
