@@ -1,3 +1,7 @@
+# 27.09.2022
+## Improvements
+* Download button for every song in playlist
+
 # 26.09.2022
 ## New feauters
 * **(Pre)Adding playlist from YouTube**
